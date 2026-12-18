@@ -1,0 +1,43 @@
+{
+    "name": "lbcdev/laravel-opening-hours",
+    "description": "Horarios de apertura persistidos para modelos Eloquent: semana, excepciones por fecha y política sin horario, sobre lbcdev/schedule-core.",
+    "keywords": ["laravel", "eloquent", "opening-hours", "schedule", "lbcdev"],
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        { "name": "LBCDev", "homepage": "https://github.com/LBCDev-Libs" }
+    ],
+    "repositories": [
+        { "type": "vcs", "url": "https://github.com/LBCDev-Libs/schedule-core" }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/database": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/support": "^11.0 || ^12.0 || ^13.0",
+        "lbcdev/schedule-core": "^0.1"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.18",
+        "orchestra/testbench": "^9.0 || ^10.0 || ^11.0",
+        "phpunit/phpunit": "^11.5 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "LBCDev\\OpeningHours\\": "src/",
+            "LBCDev\\OpeningHours\\Database\\Factories\\": "database/factories/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": { "LBCDev\\OpeningHours\\Tests\\": "tests/" }
+    },
+    "extra": {
+        "laravel": {
+            "providers": ["LBCDev\\OpeningHours\\OpeningHoursServiceProvider"]
+        }
+    },
+    "scripts": { "test": "phpunit", "lint": "pint --test" },
+    "config": { "sort-packages": true },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
