@@ -1,6 +1,6 @@
 # lbcdev/laravel-opening-hours
 
-🚧 **Pre-1.0** · PHP ^8.2 · Laravel 11, 12 y 13 (13 requiere PHP ≥8.3) · MIT
+🚧 **Pre-1.0** · PHP ^8.2 · Laravel 12 y 13 (13 requiere PHP ≥8.3) · MIT
 
 Capa Eloquent de la suite de horarios de LBCDev. Persiste la semana y las excepciones de cualquier modelo. El núcleo PHP `lbcdev/schedule-core` valida las franjas, evalúa los instantes con Spatie y ofrece un generador de huecos.
 
