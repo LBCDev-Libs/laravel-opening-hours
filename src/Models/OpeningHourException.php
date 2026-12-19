@@ -13,7 +13,7 @@ class OpeningHourException extends Model
 {
     use HasFactory;
 
-    protected $fillable = ['date', 'day_type', 'ranges', 'reason'];
+    protected $fillable = ['date', 'end_date', 'day_type', 'ranges', 'reason'];
 
     protected $casts = [
         'ranges' => 'array',

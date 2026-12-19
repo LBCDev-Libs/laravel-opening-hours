@@ -2,7 +2,19 @@
 
 Este proyecto sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
-## [0.1.0] - Sin publicar
+## [0.2.0] - Sin publicar
+
+### Añadido
+
+- Franjas nocturnas, excepciones de rango y temporadas concretas o anuales con migración incremental y relaciones Eloquent.
+- Consultas `resolveDate()` y `hoursForDate()`, resúmenes de temporadas y reglas de validación en español e inglés.
+
+### Cambiado
+
+- El paquete requiere `lbcdev/schedule-core ^0.2`. La política sin horario tiene en cuenta las aperturas excepcionales y de temporada.
+- El contrato incorpora la gestión de temporadas y permite eliminar excepciones por inicio y fin.
+
+## [0.1.0]
 
 ### Añadido
 
