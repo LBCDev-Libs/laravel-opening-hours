@@ -8,14 +8,14 @@ Turnómetro migrará su tabla `horarios_oficina` a estas relaciones. La migraci�
 
 ## Instalación
 
-Cuando el paquete esté publicado, ejecuta en tu aplicación:
+Ejecuta en tu aplicación:
 
 ```bash
 composer require lbcdev/laravel-opening-hours
 php artisan migrate
 ```
 
-Laravel descubre el proveedor y carga la migración automáticamente. Si el núcleo aún no está en Packagist, registra también el repositorio VCS `https://github.com/LBCDev-Libs/schedule-core` en el Composer de la aplicación. Composer solo consulta los repositorios del proyecto raíz.
+Laravel descubre el proveedor y carga la migración automáticamente.
 
 Para personalizar la instalación antes de migrar:
 
